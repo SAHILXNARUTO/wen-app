@@ -1,0 +1,34 @@
+body {
+  background: radial-gradient(circle, #111, #000);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.game h1 {
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+button {
+  background: #00ffcc;
+  border: none;
+  color: black;
+  font-size: 18px;
+  padding: 12px 24px;
+  margin: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00ffcc;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+}
